@@ -1,0 +1,301 @@
+Sale ID,Date of Sale,Car Brand,Model,Year of Manufacture,Fuel Type,Transmission,Customer Region,Sale Price,Dealer Name
+S0001,2022-10-09,Toyota,Corolla,2018,Diesel,Manual,North,55752.46,Dealer_A
+S0002,2022-02-02,Tesla,Model 3,2015,Petrol,Manual,South,42901.65,Dealer_A
+S0003,2023-10-28,Tesla,Model S,2023,Hybrid,Manual,West,49194.93,Dealer_A
+S0004,2023-03-09,Hyundai,Verna,2020,Electric,Manual,South,76790.98,Dealer_C
+S0005,2023-01-25,Toyota,Corolla,2016,Electric,Automatic,East,65534.62,Dealer_D
+S0006,2023-01-23,Tesla,Model S,2016,Electric,Automatic,South,57842.89,Dealer_A
+S0007,2022-03-23,Hyundai,Creta,2018,Petrol,Automatic,East,39005.77,Dealer_C
+S0008,2022-12-30,Hyundai,Creta,2018,Electric,Manual,South,45060.49,Dealer_B
+S0009,2023-01-24,Hyundai,Creta,2019,Diesel,Automatic,North,22178.61,Dealer_A
+S0010,2022-10-02,Honda,City,2016,Diesel,Automatic,South,54157.9,Dealer_D
+S0011,2022-09-29,BMW,X5,2017,Diesel,Automatic,West,72336.72,Dealer_D
+S0012,2022-05-22,Honda,Civic,2023,Hybrid,Manual,North,69582.72,Dealer_B
+S0013,2023-03-09,Hyundai,Verna,2016,Hybrid,Automatic,West,44683.58,Dealer_A
+S0014,2023-07-04,Toyota,Fortuner,2019,Electric,Manual,East,37607.39,Dealer_D
+S0015,2022-09-27,Toyota,Fortuner,2023,Diesel,Manual,East,68125.2,Dealer_B
+S0016,2022-06-15,Hyundai,Creta,2023,Petrol,Automatic,West,6460.76,Dealer_C
+S0017,2022-03-01,Honda,Civic,2018,Petrol,Manual,West,66201.74,Dealer_B
+S0018,2023-05-02,Hyundai,Verna,2023,Diesel,Automatic,West,77327.22,Dealer_B
+S0019,2023-11-19,Honda,City,2020,Hybrid,Automatic,North,23592.92,Dealer_A
+S0020,2023-08-26,Honda,Civic,2023,Diesel,Manual,North,10324.48,Dealer_A
+S0021,2022-02-02,Hyundai,i20,2020,Petrol,Manual,East,55173.33,Dealer_B
+S0022,2023-08-08,Tesla,Model S,2022,Diesel,Automatic,West,19280.74,Dealer_A
+S0023,2023-03-10,BMW,3 Series,2021,Hybrid,Manual,North,9545.95,Dealer_C
+S0024,2022-07-16,Toyota,Corolla,2018,Hybrid,Manual,West,18761.6,Dealer_D
+S0025,2023-03-30,Hyundai,i20,2023,Petrol,Manual,North,77674.72,Dealer_B
+S0026,2023-05-13,Hyundai,Creta,2022,Diesel,Automatic,North,17347.78,Dealer_A
+S0027,2023-04-11,BMW,3 Series,2019,Hybrid,Automatic,South,19242.34,Dealer_B
+S0028,2023-07-10,Toyota,Fortuner,2015,Electric,Manual,North,48813.32,Dealer_B
+S0029,2022-03-24,Toyota,Fortuner,2017,Petrol,Manual,South,35283.17,Dealer_B
+S0030,2022-02-10,Tesla,Model X,2016,Hybrid,Automatic,East,20319.44,Dealer_C
+S0031,2023-02-10,Hyundai,Creta,2017,Electric,Automatic,East,74676.37,Dealer_A
+S0032,2023-09-29,Toyota,Camry,2016,Petrol,Manual,East,14934.24,Dealer_C
+S0033,2023-01-14,Toyota,Corolla,2019,Diesel,Automatic,East,50875.83,Dealer_A
+S0034,2023-11-11,Tesla,Model 3,2016,Diesel,Automatic,North,71728.45,Dealer_B
+S0035,2023-09-12,Honda,City,2018,Electric,Manual,East,42905.68,Dealer_C
+S0036,2023-10-12,Toyota,Corolla,2021,Electric,Manual,North,30016.74,Dealer_B
+S0037,2023-03-29,Honda,Civic,2023,Hybrid,Manual,North,10643.29,Dealer_B
+S0038,2023-01-14,Tesla,Model S,2023,Diesel,Automatic,South,8137.16,Dealer_C
+S0039,2022-08-04,Toyota,Camry,2018,Petrol,Automatic,West,78037.78,Dealer_B
+S0040,2022-07-01,Hyundai,i20,2021,Petrol,Manual,East,63678.99,Dealer_D
+S0041,2022-06-13,Hyundai,Creta,2016,Hybrid,Manual,West,21682.53,Dealer_D
+S0042,2022-08-22,Honda,City,2018,Petrol,Manual,West,29619.65,Dealer_A
+S0043,2023-10-19,Honda,City,2023,Hybrid,Automatic,North,13650.63,Dealer_C
+S0044,2022-09-29,Hyundai,Verna,2015,Petrol,Automatic,East,59640.88,Dealer_C
+S0045,2023-06-08,BMW,5 Series,2016,Hybrid,Manual,East,8328.99,Dealer_D
+S0046,2023-07-06,Toyota,Fortuner,2018,Electric,Automatic,North,76165.59,Dealer_C
+S0047,2023-11-11,Tesla,Model 3,2016,Electric,Automatic,West,29463.72,Dealer_C
+S0048,2022-07-16,Tesla,Model S,2021,Hybrid,Manual,East,35455.64,Dealer_A
+S0049,2022-08-04,Honda,City,2021,Electric,Automatic,West,38161.98,Dealer_B
+S0050,2022-06-23,Tesla,Model 3,2016,Electric,Automatic,North,66381.76,Dealer_B
+S0051,2022-07-23,Honda,Civic,2017,Petrol,Manual,South,78795.2,Dealer_A
+S0052,2023-10-07,BMW,3 Series,2018,Hybrid,Automatic,West,23298.83,Dealer_A
+S0053,2022-08-13,Toyota,Camry,2017,Hybrid,Manual,South,73810.25,Dealer_A
+S0054,2023-04-21,BMW,X5,2023,Electric,Automatic,West,67292.69,Dealer_D
+S0055,2023-05-02,Hyundai,Verna,2022,Electric,Manual,East,62436.03,Dealer_D
+S0056,2023-03-27,Hyundai,Creta,2016,Electric,Manual,East,30188.57,Dealer_A
+S0057,2022-08-25,Hyundai,i20,2021,Diesel,Manual,North,36115.09,Dealer_C
+S0058,2023-03-02,Tesla,Model 3,2015,Diesel,Automatic,West,72862.89,Dealer_A
+S0059,2023-05-04,Tesla,Model 3,2015,Electric,Automatic,West,69008.6,Dealer_D
+S0060,2023-07-14,Tesla,Model X,2018,Hybrid,Manual,East,37687.7,Dealer_A
+S0061,2023-11-16,BMW,3 Series,2021,Diesel,Automatic,South,78554.15,Dealer_A
+S0062,2023-08-01,BMW,5 Series,2015,Petrol,Automatic,South,70013.85,Dealer_B
+S0063,2023-01-24,Toyota,Camry,2020,Diesel,Automatic,East,30312.54,Dealer_D
+S0064,2022-09-16,Honda,City,2016,Hybrid,Manual,North,79993.09,Dealer_C
+S0065,2022-03-12,Hyundai,Verna,2015,Petrol,Manual,South,67942.16,Dealer_B
+S0066,2023-04-30,Hyundai,i20,2016,Diesel,Automatic,East,62517.36,Dealer_B
+S0067,2022-04-28,Tesla,Model X,2017,Electric,Manual,North,74666.54,Dealer_D
+S0068,2022-07-23,BMW,5 Series,2016,Diesel,Manual,East,68771.99,Dealer_A
+S0069,2022-12-22,Tesla,Model S,2023,Hybrid,Automatic,North,42947.06,Dealer_C
+S0070,2023-05-17,Toyota,Camry,2016,Hybrid,Automatic,West,58048.15,Dealer_D
+S0071,2023-06-19,Hyundai,Verna,2019,Hybrid,Automatic,West,66930.09,Dealer_C
+S0072,2022-03-30,Honda,Civic,2019,Hybrid,Manual,West,47738.72,Dealer_D
+S0073,2023-05-22,Honda,Civic,2020,Diesel,Automatic,South,31611.87,Dealer_C
+S0074,2023-09-03,Honda,City,2019,Petrol,Manual,North,23101.7,Dealer_D
+S0075,2022-09-04,BMW,5 Series,2022,Hybrid,Automatic,North,11979.0,Dealer_B
+S0076,2022-09-07,BMW,5 Series,2019,Electric,Automatic,East,36912.79,Dealer_C
+S0077,2023-04-10,Honda,CR-V,2019,Electric,Automatic,South,14049.19,Dealer_B
+S0078,2023-07-03,Honda,Civic,2017,Diesel,Manual,West,25737.47,Dealer_C
+S0079,2022-10-31,Toyota,Corolla,2018,Electric,Manual,East,6061.13,Dealer_B
+S0080,2022-02-25,Honda,Civic,2023,Electric,Manual,West,12694.07,Dealer_A
+S0081,2023-04-26,Tesla,Model 3,2022,Hybrid,Automatic,South,77412.32,Dealer_C
+S0082,2022-03-08,BMW,X5,2021,Hybrid,Manual,North,16379.53,Dealer_C
+S0083,2022-05-02,Toyota,Corolla,2023,Hybrid,Manual,West,38788.58,Dealer_D
+S0084,2023-03-16,Honda,CR-V,2019,Petrol,Manual,South,51913.63,Dealer_C
+S0085,2022-09-03,Toyota,Corolla,2017,Petrol,Manual,North,35638.82,Dealer_D
+S0086,2022-08-26,Honda,Civic,2019,Electric,Automatic,North,56553.87,Dealer_C
+S0087,2022-07-22,Tesla,Model X,2021,Petrol,Manual,South,73130.86,Dealer_B
+S0088,2022-06-19,Toyota,Corolla,2019,Electric,Automatic,North,40152.35,Dealer_C
+S0089,2023-05-28,BMW,3 Series,2023,Hybrid,Automatic,North,49852.75,Dealer_D
+S0090,2022-09-14,Honda,CR-V,2015,Petrol,Manual,North,79967.93,Dealer_C
+S0091,2022-06-29,Tesla,Model S,2022,Hybrid,Automatic,South,79770.91,Dealer_D
+S0092,2023-04-27,BMW,X5,2020,Hybrid,Automatic,East,55260.01,Dealer_B
+S0093,2023-12-12,Honda,City,2022,Electric,Automatic,North,39111.94,Dealer_C
+S0094,2022-04-29,Honda,City,2021,Petrol,Automatic,West,9065.31,Dealer_C
+S0095,2023-10-03,Tesla,Model 3,2022,Petrol,Manual,East,46191.47,Dealer_C
+S0096,2023-05-12,BMW,5 Series,2016,Petrol,Manual,South,28306.26,Dealer_A
+S0097,2022-04-06,Tesla,Model 3,2018,Petrol,Automatic,North,53578.23,Dealer_B
+S0098,2022-10-26,BMW,5 Series,2023,Electric,Automatic,West,78518.35,Dealer_B
+S0099,2022-05-29,BMW,5 Series,2021,Diesel,Manual,North,25718.56,Dealer_D
+S0100,2022-10-01,Honda,CR-V,2015,Electric,Automatic,West,69894.54,Dealer_D
+S0101,2022-12-20,Tesla,Model 3,2020,Hybrid,Automatic,East,70220.13,Dealer_B
+S0102,2022-08-28,Tesla,Model 3,2021,Petrol,Automatic,West,57892.09,Dealer_D
+S0103,2023-10-30,BMW,5 Series,2017,Hybrid,Manual,South,42671.84,Dealer_C
+S0104,2022-04-13,Toyota,Camry,2023,Hybrid,Manual,South,35748.4,Dealer_B
+S0105,2022-09-29,Toyota,Camry,2020,Hybrid,Manual,East,68925.6,Dealer_D
+S0106,2023-05-15,Honda,CR-V,2023,Petrol,Manual,South,52337.08,Dealer_C
+S0107,2022-04-03,Hyundai,Verna,2021,Petrol,Manual,West,17477.36,Dealer_C
+S0108,2022-11-29,Toyota,Corolla,2015,Electric,Automatic,East,37301.51,Dealer_B
+S0109,2023-08-03,Tesla,Model 3,2017,Diesel,Manual,North,50711.88,Dealer_D
+S0110,2022-09-04,Tesla,Model X,2022,Diesel,Manual,West,52842.85,Dealer_D
+S0111,2022-01-10,Honda,CR-V,2022,Electric,Manual,North,38129.73,Dealer_C
+S0112,2023-10-17,Tesla,Model 3,2021,Electric,Automatic,East,19941.27,Dealer_D
+S0113,2022-08-31,BMW,X5,2021,Electric,Automatic,East,6645.47,Dealer_D
+S0114,2023-08-03,Honda,Civic,2015,Hybrid,Automatic,South,50529.87,Dealer_C
+S0115,2022-07-14,Hyundai,Verna,2019,Diesel,Manual,North,28169.97,Dealer_D
+S0116,2023-01-09,Toyota,Fortuner,2017,Petrol,Automatic,East,61061.06,Dealer_B
+S0117,2023-07-07,Hyundai,i20,2020,Electric,Manual,East,73553.67,Dealer_D
+S0118,2022-12-13,Honda,CR-V,2016,Hybrid,Manual,South,61561.36,Dealer_B
+S0119,2023-01-10,BMW,5 Series,2016,Hybrid,Manual,East,45242.92,Dealer_D
+S0120,2023-11-20,Honda,CR-V,2019,Hybrid,Automatic,North,55612.74,Dealer_D
+S0121,2023-07-29,Toyota,Fortuner,2020,Diesel,Manual,West,73204.07,Dealer_C
+S0122,2022-05-24,BMW,X5,2015,Petrol,Automatic,West,13709.04,Dealer_B
+S0123,2023-02-02,Tesla,Model S,2022,Electric,Automatic,South,71406.03,Dealer_A
+S0124,2023-02-22,BMW,5 Series,2019,Petrol,Automatic,South,38253.73,Dealer_B
+S0125,2023-12-04,Honda,Civic,2020,Electric,Manual,West,25691.11,Dealer_A
+S0126,2023-11-10,BMW,X5,2018,Petrol,Manual,East,23267.67,Dealer_B
+S0127,2022-03-12,Tesla,Model S,2023,Diesel,Manual,South,29641.97,Dealer_B
+S0128,2022-10-11,Tesla,Model S,2017,Diesel,Automatic,South,13244.48,Dealer_A
+S0129,2023-01-02,Hyundai,i20,2018,Electric,Manual,South,24902.56,Dealer_B
+S0130,2022-04-27,BMW,5 Series,2016,Hybrid,Automatic,East,43492.85,Dealer_A
+S0131,2022-08-15,BMW,5 Series,2015,Electric,Automatic,North,9561.91,Dealer_D
+S0132,2023-12-04,BMW,3 Series,2016,Hybrid,Automatic,North,72445.01,Dealer_C
+S0133,2022-03-09,Tesla,Model S,2017,Electric,Automatic,West,79597.08,Dealer_C
+S0134,2023-09-12,BMW,5 Series,2021,Petrol,Manual,South,37255.25,Dealer_B
+S0135,2023-04-10,BMW,3 Series,2021,Hybrid,Manual,East,37007.3,Dealer_C
+S0136,2023-12-05,Honda,Civic,2022,Petrol,Manual,North,11992.26,Dealer_A
+S0137,2023-07-24,Honda,Civic,2015,Electric,Manual,West,31519.86,Dealer_D
+S0138,2023-09-07,Toyota,Camry,2019,Electric,Manual,South,16604.76,Dealer_D
+S0139,2022-12-25,Hyundai,i20,2023,Electric,Manual,East,48057.5,Dealer_D
+S0140,2023-09-21,Tesla,Model X,2023,Petrol,Automatic,North,18531.21,Dealer_C
+S0141,2022-01-07,Honda,City,2017,Diesel,Automatic,North,15640.6,Dealer_A
+S0142,2023-06-28,Toyota,Fortuner,2018,Hybrid,Automatic,West,30567.2,Dealer_C
+S0143,2022-11-29,Honda,CR-V,2016,Petrol,Manual,South,61582.69,Dealer_A
+S0144,2023-03-30,Toyota,Camry,2021,Hybrid,Automatic,West,25487.51,Dealer_A
+S0145,2022-04-24,Honda,City,2019,Hybrid,Automatic,North,21538.88,Dealer_A
+S0146,2022-11-05,Toyota,Corolla,2018,Diesel,Automatic,East,29609.18,Dealer_A
+S0147,2023-03-17,BMW,5 Series,2017,Diesel,Automatic,South,42519.68,Dealer_C
+S0148,2022-02-13,Toyota,Camry,2021,Petrol,Automatic,North,69658.25,Dealer_D
+S0149,2023-12-28,Tesla,Model 3,2021,Electric,Manual,West,6564.24,Dealer_C
+S0150,2023-04-17,Hyundai,Verna,2020,Petrol,Automatic,North,23248.74,Dealer_D
+S0151,2023-02-10,Tesla,Model S,2019,Electric,Manual,East,63433.84,Dealer_A
+S0152,2022-04-27,Tesla,Model X,2023,Diesel,Automatic,East,59553.43,Dealer_B
+S0153,2022-05-30,Hyundai,i20,2019,Diesel,Manual,South,62016.15,Dealer_A
+S0154,2023-05-21,Hyundai,Verna,2022,Hybrid,Automatic,East,16321.81,Dealer_A
+S0155,2023-10-09,BMW,3 Series,2019,Electric,Manual,East,43050.27,Dealer_C
+S0156,2022-02-08,BMW,3 Series,2015,Electric,Automatic,North,53349.99,Dealer_A
+S0157,2023-06-04,Tesla,Model X,2021,Hybrid,Manual,West,73178.75,Dealer_B
+S0158,2023-05-03,Honda,CR-V,2023,Diesel,Manual,West,12762.64,Dealer_C
+S0159,2023-10-24,Toyota,Fortuner,2017,Petrol,Manual,West,79323.95,Dealer_B
+S0160,2022-10-17,Honda,City,2021,Hybrid,Automatic,North,64192.02,Dealer_C
+S0161,2022-04-07,Toyota,Camry,2023,Hybrid,Automatic,East,59280.02,Dealer_B
+S0162,2023-08-20,Honda,Civic,2017,Electric,Automatic,West,14671.37,Dealer_A
+S0163,2023-01-21,Honda,CR-V,2020,Diesel,Manual,West,43136.64,Dealer_A
+S0164,2022-07-04,Honda,City,2018,Electric,Automatic,South,21990.73,Dealer_B
+S0165,2022-10-30,Hyundai,i20,2016,Petrol,Automatic,South,49793.48,Dealer_B
+S0166,2023-12-11,Hyundai,i20,2017,Hybrid,Manual,West,32322.46,Dealer_B
+S0167,2022-10-19,BMW,5 Series,2022,Diesel,Manual,East,77419.75,Dealer_D
+S0168,2023-11-26,Hyundai,Creta,2022,Hybrid,Automatic,West,42718.0,Dealer_D
+S0169,2023-09-12,Hyundai,i20,2017,Electric,Manual,West,70558.77,Dealer_A
+S0170,2022-10-19,Tesla,Model S,2016,Diesel,Automatic,West,72897.97,Dealer_B
+S0171,2022-08-16,BMW,X5,2022,Electric,Manual,West,8994.27,Dealer_C
+S0172,2022-03-25,Hyundai,Creta,2020,Diesel,Manual,East,74811.94,Dealer_C
+S0173,2022-02-09,Hyundai,i20,2019,Hybrid,Manual,West,38645.11,Dealer_A
+S0174,2022-09-20,Toyota,Corolla,2018,Diesel,Automatic,North,63212.95,Dealer_B
+S0175,2022-02-18,Honda,Civic,2018,Hybrid,Automatic,North,13314.34,Dealer_D
+S0176,2022-01-17,Tesla,Model X,2023,Diesel,Manual,East,37192.92,Dealer_C
+S0177,2023-03-03,Hyundai,Verna,2017,Petrol,Automatic,North,76505.28,Dealer_A
+S0178,2022-02-14,BMW,3 Series,2021,Electric,Automatic,North,31782.04,Dealer_A
+S0179,2023-11-04,Honda,Civic,2016,Electric,Manual,North,31422.43,Dealer_C
+S0180,2023-04-21,Hyundai,Verna,2022,Diesel,Manual,North,58703.38,Dealer_D
+S0181,2022-07-26,Toyota,Camry,2015,Diesel,Manual,East,75002.82,Dealer_D
+S0182,2022-09-17,Tesla,Model 3,2015,Diesel,Automatic,East,69660.39,Dealer_A
+S0183,2022-05-08,Honda,City,2020,Hybrid,Automatic,West,72097.81,Dealer_D
+S0184,2023-05-24,Honda,Civic,2022,Electric,Automatic,North,59531.1,Dealer_A
+S0185,2022-07-04,BMW,5 Series,2023,Electric,Automatic,North,11005.17,Dealer_C
+S0186,2023-09-10,Honda,City,2021,Diesel,Automatic,East,38534.72,Dealer_C
+S0187,2022-10-09,Tesla,Model 3,2015,Petrol,Automatic,East,43481.45,Dealer_B
+S0188,2023-09-15,Toyota,Corolla,2022,Petrol,Manual,North,22699.65,Dealer_C
+S0189,2023-08-04,Honda,City,2015,Diesel,Automatic,East,32901.0,Dealer_A
+S0190,2023-06-27,Tesla,Model S,2020,Hybrid,Automatic,East,23720.87,Dealer_A
+S0191,2022-07-10,Toyota,Fortuner,2022,Hybrid,Manual,East,63122.34,Dealer_D
+S0192,2022-10-20,Hyundai,Verna,2022,Diesel,Manual,South,68961.97,Dealer_D
+S0193,2023-04-01,Hyundai,Verna,2016,Electric,Automatic,North,46249.79,Dealer_C
+S0194,2023-12-30,Honda,Civic,2017,Electric,Manual,North,78884.94,Dealer_B
+S0195,2022-01-27,Hyundai,Creta,2020,Electric,Automatic,South,50896.13,Dealer_A
+S0196,2023-02-12,Toyota,Camry,2022,Hybrid,Automatic,North,14399.51,Dealer_C
+S0197,2023-04-23,Toyota,Camry,2023,Electric,Manual,South,62583.62,Dealer_B
+S0198,2022-02-26,BMW,5 Series,2016,Diesel,Automatic,South,17147.52,Dealer_B
+S0199,2022-10-18,Honda,CR-V,2016,Electric,Manual,East,14387.77,Dealer_C
+S0200,2022-04-06,Tesla,Model X,2023,Diesel,Manual,South,54404.97,Dealer_C
+S0201,2022-01-30,Tesla,Model S,2016,Petrol,Automatic,South,62521.93,Dealer_D
+S0202,2022-02-01,Tesla,Model X,2022,Electric,Automatic,West,23365.84,Dealer_D
+S0203,2022-03-16,Honda,City,2015,Diesel,Automatic,West,41318.83,Dealer_B
+S0204,2022-05-28,Honda,CR-V,2020,Electric,Automatic,West,14807.46,Dealer_C
+S0205,2022-04-19,Tesla,Model X,2020,Diesel,Automatic,North,25060.38,Dealer_B
+S0206,2022-02-21,Hyundai,i20,2019,Hybrid,Automatic,South,77201.44,Dealer_B
+S0207,2022-11-17,Honda,CR-V,2018,Diesel,Automatic,West,42406.98,Dealer_C
+S0208,2022-04-03,BMW,X5,2021,Hybrid,Manual,South,48750.81,Dealer_A
+S0209,2023-05-22,Toyota,Camry,2022,Electric,Manual,North,37319.58,Dealer_C
+S0210,2023-01-10,Honda,City,2015,Hybrid,Manual,South,32189.28,Dealer_C
+S0211,2023-06-01,Toyota,Camry,2022,Electric,Manual,South,78131.21,Dealer_D
+S0212,2023-07-26,Honda,City,2020,Diesel,Manual,West,42505.84,Dealer_A
+S0213,2024-01-01,Toyota,Corolla,2020,Hybrid,Automatic,South,50469.54,Dealer_B
+S0214,2022-11-23,Honda,CR-V,2017,Hybrid,Automatic,East,43048.62,Dealer_D
+S0215,2023-05-02,Tesla,Model 3,2015,Electric,Automatic,North,78492.35,Dealer_C
+S0216,2023-05-01,Toyota,Fortuner,2019,Diesel,Manual,West,17788.4,Dealer_D
+S0217,2022-09-06,Hyundai,Verna,2015,Petrol,Manual,North,38077.89,Dealer_D
+S0218,2023-12-09,Hyundai,Creta,2018,Hybrid,Automatic,North,57933.14,Dealer_B
+S0219,2023-11-10,Tesla,Model 3,2022,Hybrid,Automatic,South,39474.76,Dealer_C
+S0220,2023-11-24,Tesla,Model 3,2019,Hybrid,Manual,South,25925.48,Dealer_C
+S0221,2022-10-23,Hyundai,Creta,2018,Hybrid,Automatic,West,31160.24,Dealer_C
+S0222,2023-08-11,Honda,Civic,2023,Hybrid,Automatic,East,76595.66,Dealer_B
+S0223,2022-10-22,Honda,Civic,2016,Electric,Automatic,East,61050.39,Dealer_B
+S0224,2022-10-05,Hyundai,Verna,2023,Electric,Manual,North,51175.78,Dealer_B
+S0225,2023-11-17,Hyundai,i20,2023,Diesel,Manual,North,12514.85,Dealer_C
+S0226,2023-11-29,BMW,X5,2017,Petrol,Manual,West,53966.96,Dealer_D
+S0227,2022-07-24,BMW,5 Series,2019,Electric,Automatic,North,73095.27,Dealer_A
+S0228,2023-07-02,Tesla,Model S,2015,Diesel,Automatic,South,75044.2,Dealer_A
+S0229,2022-07-10,BMW,3 Series,2019,Petrol,Manual,East,47597.14,Dealer_A
+S0230,2023-04-11,Honda,City,2023,Hybrid,Manual,West,25462.78,Dealer_A
+S0231,2023-04-15,Honda,Civic,2019,Diesel,Manual,East,64307.57,Dealer_B
+S0232,2023-10-17,Hyundai,Verna,2021,Hybrid,Automatic,North,35062.49,Dealer_A
+S0233,2023-05-04,Hyundai,i20,2020,Diesel,Manual,East,33768.08,Dealer_D
+S0234,2022-11-06,Honda,City,2015,Electric,Automatic,South,9659.32,Dealer_A
+S0235,2022-06-13,BMW,3 Series,2021,Electric,Manual,East,32565.79,Dealer_B
+S0236,2023-05-05,Hyundai,i20,2017,Hybrid,Automatic,West,57645.55,Dealer_D
+S0237,2022-08-12,Tesla,Model X,2018,Petrol,Automatic,East,10857.7,Dealer_A
+S0238,2023-06-02,Toyota,Fortuner,2018,Diesel,Manual,East,69086.45,Dealer_D
+S0239,2022-07-30,Toyota,Fortuner,2022,Petrol,Automatic,North,39007.42,Dealer_D
+S0240,2022-03-01,BMW,5 Series,2023,Hybrid,Automatic,North,34696.15,Dealer_A
+S0241,2022-03-16,Hyundai,Verna,2015,Hybrid,Automatic,North,45587.26,Dealer_A
+S0242,2022-02-02,Toyota,Camry,2019,Hybrid,Manual,South,62437.08,Dealer_D
+S0243,2023-04-05,Honda,City,2021,Hybrid,Manual,South,54015.06,Dealer_C
+S0244,2023-07-05,Toyota,Corolla,2021,Diesel,Manual,North,61713.46,Dealer_C
+S0245,2023-07-12,BMW,5 Series,2021,Hybrid,Manual,South,39546.9,Dealer_B
+S0246,2022-04-26,Honda,Civic,2015,Hybrid,Manual,South,20456.12,Dealer_A
+S0247,2023-04-03,Tesla,Model S,2015,Diesel,Manual,West,37922.21,Dealer_B
+S0248,2023-05-31,Toyota,Corolla,2019,Diesel,Automatic,East,22767.8,Dealer_B
+S0249,2023-02-28,Tesla,Model S,2019,Electric,Manual,South,51949.49,Dealer_D
+S0250,2022-02-18,Tesla,Model 3,2020,Hybrid,Automatic,West,35619.44,Dealer_C
+S0251,2023-07-05,BMW,X5,2022,Diesel,Manual,East,69315.59,Dealer_B
+S0252,2023-07-30,BMW,X5,2021,Hybrid,Manual,West,23214.39,Dealer_B
+S0253,2022-03-22,Honda,CR-V,2022,Electric,Manual,South,8865.25,Dealer_D
+S0254,2022-02-10,Tesla,Model X,2016,Diesel,Manual,West,20666.68,Dealer_C
+S0255,2022-08-05,Honda,Civic,2018,Petrol,Automatic,South,57171.97,Dealer_B
+S0256,2023-07-20,BMW,X5,2020,Electric,Automatic,West,45023.76,Dealer_C
+S0257,2023-01-04,Honda,City,2023,Hybrid,Automatic,North,65211.25,Dealer_D
+S0258,2023-01-15,Honda,Civic,2020,Hybrid,Manual,South,60593.93,Dealer_A
+S0259,2023-08-22,Honda,CR-V,2021,Electric,Manual,South,29739.9,Dealer_D
+S0260,2023-05-27,Tesla,Model S,2023,Electric,Automatic,West,77488.12,Dealer_D
+S0261,2022-12-27,BMW,X5,2017,Diesel,Automatic,South,73767.45,Dealer_A
+S0262,2022-03-18,Tesla,Model S,2015,Petrol,Automatic,South,68190.85,Dealer_B
+S0263,2022-06-04,Toyota,Fortuner,2015,Diesel,Automatic,East,9533.76,Dealer_D
+S0264,2022-01-07,BMW,X5,2023,Hybrid,Manual,North,44706.32,Dealer_C
+S0265,2022-01-18,Tesla,Model 3,2023,Hybrid,Manual,North,73853.66,Dealer_B
+S0266,2023-09-27,Hyundai,i20,2023,Electric,Automatic,East,64620.22,Dealer_A
+S0267,2023-04-16,Honda,City,2018,Diesel,Automatic,North,54030.18,Dealer_A
+S0268,2023-01-24,Toyota,Camry,2021,Hybrid,Manual,North,57713.39,Dealer_A
+S0269,2023-10-23,BMW,3 Series,2020,Petrol,Manual,South,20856.28,Dealer_D
+S0270,2022-03-18,Honda,Civic,2019,Petrol,Manual,East,6174.36,Dealer_B
+S0271,2023-12-31,Tesla,Model S,2021,Petrol,Automatic,South,47296.86,Dealer_D
+S0272,2023-01-29,Tesla,Model 3,2017,Petrol,Automatic,North,12326.43,Dealer_B
+S0273,2023-09-12,Toyota,Camry,2021,Electric,Manual,East,63766.11,Dealer_D
+S0274,2022-12-31,BMW,X5,2023,Hybrid,Automatic,South,55977.11,Dealer_D
+S0275,2022-10-30,Toyota,Fortuner,2018,Petrol,Manual,East,16566.57,Dealer_B
+S0276,2023-01-05,BMW,3 Series,2016,Petrol,Manual,East,38355.19,Dealer_C
+S0277,2022-03-31,Toyota,Corolla,2017,Hybrid,Automatic,West,12746.97,Dealer_A
+S0278,2022-04-06,Honda,CR-V,2020,Hybrid,Manual,East,36035.76,Dealer_A
+S0279,2023-08-09,Tesla,Model S,2023,Diesel,Automatic,South,15413.0,Dealer_C
+S0280,2022-05-30,Honda,City,2016,Diesel,Automatic,East,36582.68,Dealer_D
+S0281,2022-09-15,Toyota,Camry,2018,Hybrid,Manual,West,13022.93,Dealer_C
+S0282,2022-12-07,Toyota,Camry,2021,Electric,Automatic,East,37296.22,Dealer_B
+S0283,2023-09-10,Honda,City,2018,Hybrid,Automatic,South,77343.1,Dealer_C
+S0284,2023-12-13,Honda,CR-V,2022,Diesel,Automatic,West,26022.51,Dealer_D
+S0285,2023-08-01,Honda,Civic,2018,Diesel,Manual,West,75723.12,Dealer_B
+S0286,2023-12-11,BMW,3 Series,2016,Hybrid,Automatic,South,52500.2,Dealer_B
+S0287,2022-06-07,Honda,CR-V,2021,Hybrid,Manual,West,79302.55,Dealer_D
+S0288,2023-07-02,Tesla,Model 3,2023,Hybrid,Manual,East,57622.57,Dealer_A
+S0289,2023-11-05,Toyota,Corolla,2020,Diesel,Manual,West,77510.84,Dealer_C
+S0290,2022-01-11,BMW,X5,2016,Electric,Manual,South,38433.39,Dealer_D
+S0291,2023-08-26,BMW,5 Series,2023,Diesel,Automatic,North,41207.83,Dealer_C
+S0292,2022-04-29,BMW,X5,2017,Electric,Automatic,East,39149.95,Dealer_B
+S0293,2022-12-23,Tesla,Model 3,2022,Petrol,Automatic,West,28918.21,Dealer_C
+S0294,2022-04-28,Toyota,Fortuner,2015,Electric,Manual,South,74744.18,Dealer_B
+S0295,2023-07-20,Tesla,Model S,2017,Electric,Automatic,West,22389.17,Dealer_D
+S0296,2023-10-18,Hyundai,i20,2021,Hybrid,Manual,South,38718.13,Dealer_D
+S0297,2023-12-23,BMW,X5,2018,Diesel,Automatic,North,48301.09,Dealer_B
+S0298,2022-07-21,Honda,City,2022,Petrol,Automatic,West,44578.63,Dealer_C
+S0299,2023-09-18,Tesla,Model 3,2021,Petrol,Automatic,East,68413.84,Dealer_B
+S0300,2023-08-28,Honda,CR-V,2016,Diesel,Automatic,North,22892.95,Dealer_A
